@@ -2,7 +2,7 @@ Welcome to the Pcap-Storm wiki!
 
 # 运行环境
 1. jvm 1.6及以上
-2. WinPcap, Jpcap
+2. LibPcap, Jpcap
 3. Storm 0.8以上
 4. Maven 支持最新版本
 
