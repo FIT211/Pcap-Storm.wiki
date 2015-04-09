@@ -2,7 +2,8 @@ Welcome to the Pcap-Storm wiki!
 
 # 运行环境
 1. jvm 1.6及以上
-2. LibPcap, Jpcap
+2. Linux/[Libpcap](http://www.tcpdump.org/),Windos/[Winpcap](http://www.winpcap.org/)
+下载[Jpcap](http://download.csdn.net/detail/huanxtt/7602087 ), LibPcap
 3. Storm 0.8以上
 4. Maven 支持最新版本
 
